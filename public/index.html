@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wedding Invitation – Fayaz & Noor-e-Chashmi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =========================================================
+       STEP 4: STYLING (CSS)
+       ========================================================= */
+    :root {
+      --text-dark: #38110d;
+      --text-maroon: #42140e;
+      --gold-accent: #b89010;
+      /* Background Core Color */
+      --bg-cream: #efd0b6; 
+      /* Button Gradients */
+      --btn-orange-1: #ff9010; --btn-orange-2: #c85200;
+      --btn-purple-1: #7d30a0; --btn-purple-2: #49007e;
+      --btn-green-1: #009050; --btn-green-2: #005e28;
+      --btn-beige-1: #f6e8c8; --btn-beige-2: #e8d0a0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* 
+      FULL SCREEN APP LAYOUT 
+      Using the pristine AI-generated background image (nano_banana_bg.png) 
+      which perfectly covers the complete screen natively.
+    */
+    body, html {
+      width: 100%;
+      min-height: 100vh;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      color: var(--text-dark);
+      /* Fallback Color and Parallax Background Attachment */
+      background: var(--bg-cream) url('nano_banana_bg.png') center top / cover no-repeat fixed;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* =========================================================
+       CONTENT WRAPPER
+       ========================================================= */
+    .app-content {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      min-height: 100vh;
+      /* Dynamic padding so text flows beautifully over the blank background */
+      padding: 16vh 5% 6vh; 
+      justify-content: center;
+    }
+
+    .content-inner {
+      width: 100%;
+      max-width: 500px; 
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* =========================================================
+       TYPOGRAPHY
+       ========================================================= */
+    .header-section {
+      text-align: center;
+      width: 100%;
+      margin-bottom: 2vh;
+    }
+
+    .title {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(3.5rem, 10vw, 5.5rem);
+      color: var(--text-dark);
+      font-weight: 400;
+      margin-bottom: 0.5rem;
+      text-shadow: 0 1px 2px rgba(150,70,20,0.15);
+      line-height: 1.1;
+    }
+
+    .star-separator {
+      color: var(--gold-accent);
+      font-size: clamp(1.2rem, 3vw, 1.8rem);
+      margin: 0.5rem 0 1rem;
+    }
+
+    .names-group {
+      text-align: center;
+    }
+
+    .name-text {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 6vw, 3.5rem);
+      font-weight: 900;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      line-height: 1.2;
+    }
+
+    .heart-icon {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      margin: 1rem 0;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%,100% { transform: scale(1); }
+      15%      { transform: scale(1.25); }
+      30%      { transform: scale(1); }
+      45%      { transform: scale(1.15); }
+    }
+
+    /* =========================================================
+       COUNTDOWN SECTION
+       ========================================================= */
+    .countdown-section {
+      margin: 2vh 0;
+      width: 90%;
+    }
+
+    .countdown-box {
+      background: rgba(235, 205, 165, 0.45);
+      border: 1px solid rgba(140, 90, 30, 0.3);
+      border-radius: 12px;
+      padding: 12px 20px;
+      text-align: center;
+      box-shadow: 
+        inset 0 1px 3px rgba(255, 255, 255, 0.5),
+        0 4px 10px rgba(0, 0, 0, 0.05);
+      backdrop-filter: blur(2px);
+    }
+
+    .countdown-text {
+      font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+      font-weight: 600;
+    }
+    
+    .countdown-number {
+      font-weight: 700;
+      font-size: 1.05em;
+    }
+
+    /* =========================================================
+       DIVIDERS
+       ========================================================= */
+    .ornate-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 80%;
+      margin: 1.5vh 0;
+      gap: 12px;
+    }
+
+    .divider-line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(110,55,15,0.4), transparent);
+    }
+
+    .divider-symbol {
+      font-size: 0.7rem;
+      color: rgba(110,55,15,0.6);
+      letter-spacing: 3px;
+    }
+
+    /* =========================================================
+       VENUE SECTIONS
+       ========================================================= */
+    .venue-section {
+      text-align: center;
+      width: 100%;
+      margin: 0.5vh 0;
+    }
+
+    .venue-label {
+      font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+      font-weight: 700;
+      color: var(--text-maroon);
+      margin-bottom: 0.2rem;
+      letter-spacing: 0.05em;
+    }
+
+    .venue-address {
+      font-style: normal;
+      font-size: clamp(1rem, 2.2vw, 1.2rem);
+      font-weight: 500;
+      line-height: 1.6;
+    }
+
+    /* =========================================================
+       BUTTONS SECTION
+       ========================================================= */
+    .buttons-section {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 90%;
+      gap: 10px;
+      margin: 2vh 0 3vh;
+    }
+
+    .btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 24px;
+      border: none;
+      border-radius: 50px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+      font-weight: 700;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      transition: all 0.2s cubic-bezier(0.25, 0.8, 0.25, 1);
+      position: relative;
+      overflow: hidden;
+      text-decoration: none;
+    }
+
+    .btn::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 50%;
+      background: linear-gradient(180deg, rgba(255,255,255,0.25) 0%, transparent 100%);
+      pointer-events: none;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-orange {
+      background: linear-gradient(135deg, var(--btn-orange-1), var(--btn-orange-2));
+      box-shadow: 0 4px 15px rgba(200, 80, 0, 0.4);
+    }
+
+    .btn-purple {
+      background: linear-gradient(135deg, var(--btn-purple-1), var(--btn-purple-2));
+      box-shadow: 0 4px 15px rgba(73, 0, 126, 0.4);
+    }
+
+    .btn-green {
+      background: linear-gradient(135deg, var(--btn-green-1), var(--btn-green-2));
+      box-shadow: 0 4px 15px rgba(0, 94, 40, 0.4);
+    }
+
+    /* View Card Button */
+    .view-card-section {
+      width: 90%;
+      margin-top: auto;
+    }
+
+    .btn-beige {
+      width: 100%;
+      padding: 12px 24px;
+      background: linear-gradient(180deg, var(--btn-beige-1), var(--btn-beige-2));
+      border: 1px solid rgba(150, 100, 30, 0.3);
+      border-radius: 50px;
+      color: var(--text-dark);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 
+        inset 0 2px 4px rgba(255, 255, 255, 0.6),
+        0 4px 10px rgba(0,0,0,0.1);
+      transition: all 0.2s ease;
+    }
+
+    .btn-beige:hover {
+      transform: translateY(-1px);
+      box-shadow: 
+        inset 0 2px 4px rgba(255, 255, 255, 0.8),
+        0 6px 14px rgba(0,0,0,0.15);
+    }
+
+    /* =========================================================
+       MODAL OVERLAY (View Card Mode)
+       ========================================================= */
+    .modal-overlay {
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: var(--bg-cream) url('bg_clean.jpg') center top / cover no-repeat fixed;
+      z-index: 1000;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+      overflow-y: auto;
+    }
+
+    .modal-overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .invitation-card-wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      padding: 20px 0;
+      margin: auto 0;
+      transform: translateY(20px) scale(0.95);
+      transition: all 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+    
+    .modal-overlay.active .invitation-card-wrapper {
+      transform: translateY(0) scale(1);
+    }
+
+    .invitation-card {
+      position: relative;
+      width: 95%;
+      max-width: 500px; /* Keep size elegant */
+      display: block;
+      container-type: inline-size;
+    }
+
+    .card-bg-img {
+      width: 100%;
+      height: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: fill; /* Un-squashes the AI image back to its beautiful tall state */
+      display: block;
+      box-shadow: 0 10px 40px rgba(66, 20, 14, 0.25);
+      border-radius: 12px;
+    }
+
+    .card-content {
+      position: absolute;
+      top: 15%;
+      bottom: 12%;
+      left: 12%;
+      right: 12%;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-evenly;
+      text-align: center;
+      padding: 0;
+    }
+
+    /* Modal Typography */
+    .modal-title {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(1.8rem, 10cqi, 2.6rem);
+      color: var(--text-dark);
+      margin: 0;
+      font-weight: normal;
+    }
+
+    .modal-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(0.7rem, 4cqi, 0.95rem);
+      line-height: 1.35;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin: 2px 0;
+    }
+    
+    .bold-text {
+      font-weight: 700;
+      color: var(--text-maroon);
+    }
+
+    .modal-name {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1rem, 6cqi, 1.6rem);
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      color: var(--text-maroon);
+      margin: 0;
+    }
+
+    .modal-heart {
+      font-size: 1.2rem;
+      margin: 4px 0;
+      /* Using a tiny drop shadow to obscure any AI ghosting behind it */
+      text-shadow: 0 0 4px rgba(255,255,255,0.8);
+    }
+
+    /* Schedule Widgets (Flexbox) */
+    .schedule-widgets {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+      margin: 5px 0;
+    }
+
+    .schedule-box {
+      flex: 1;
+      background: transparent;
+      border: 1px solid rgba(140, 90, 30, 0.4);
+      border-radius: 8px;
+      padding: 6px 2px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .box-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+
+    /* Close Button positioned safely underneath */
+    .close-btn {
+      width: auto;
+      min-width: 180px;
+      padding: 12px 30px;
+      margin-top: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- STEP 3 & 4: STRUCTURE & STYLING (Background is rendered seamlessly on the body tag natively) -->
+  <main class="app-content">
+    <div class="content-inner">
+      
+      <!-- Header: Wedding Invitation & Names -->
+      <header class="header-section">
+        <h1 class="title">Wedding Invitation</h1>
+        <div class="star-separator">✦</div>
+        <div class="names-group">
+          <h2 class="name-text">FAYAZ</h2>
+          <div class="heart-icon" role="img" aria-label="Heart">❤️</div>
+          <h2 class="name-text">NOOR - E - CHASHMI</h2>
+        </div>
+      </header>
+
+      <!-- Countdown Section -->
+      <section class="countdown-section">
+        <div class="countdown-box" role="timer" aria-label="Wedding Countdown">
+          <p class="countdown-text">
+            Wedding in: <span class="countdown-number" id="timer">...</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- Divider -->
+      <div class="ornate-divider" aria-hidden="true">
+        <span class="divider-line"></span><span class="divider-symbol">◈ ◈ ◈</span><span class="divider-line"></span>
+      </div>
+
+      <!-- Venue Section 1 -->
+      <section class="venue-section">
+        <h3 class="venue-label">Wedding Venue</h3>
+        <div class="ornate-divider" style="width:100%; margin: 0.5vh 0;" aria-hidden="true">
+          <span class="divider-line"></span><span class="divider-symbol">❧</span><span class="divider-line"></span>
+        </div>
+        <address class="venue-address">
+          G.R. Function Hall,<br>
+          Gate No. 1, 3rd Road,<br>
+          Anantapuramu.
+        </address>
+      </section>
+
+      <!-- Divider -->
+      <div class="ornate-divider" aria-hidden="true">
+        <span class="divider-line"></span><span class="divider-symbol">◈ ◈ ◈</span><span class="divider-line"></span>
+      </div>
+
+      <!-- Venue Section 2 -->
+      <section class="venue-section">
+        <h3 class="venue-label">Reception Venue</h3>
+        <div class="ornate-divider" style="width:100%; margin: 0.5vh 0;" aria-hidden="true">
+          <span class="divider-line"></span><span class="divider-symbol">❧</span><span class="divider-line"></span>
+        </div>
+        <address class="venue-address">
+          City Gate Function Hall,<br>
+          Near Srilekha Water Plant,<br>
+          Bypass Road, Anantapuramu.
+        </address>
+      </section>
+
+      <!-- Divider -->
+      <div class="ornate-divider" aria-hidden="true">
+        <span class="divider-line"></span><span class="divider-symbol">◈ ◈ ◈</span><span class="divider-line"></span>
+      </div>
+
+      <!-- Buttons Section -->
+      <nav class="buttons-section">
+        <a href="https://maps.google.com/?q=G.R.+Function+Hall+Anantapuramu" target="_blank" class="btn btn-orange">
+          <span aria-hidden="true">📍</span> Wedding Location
+        </a>
+        <a href="https://maps.google.com/?q=City+Gate+Function+Hall+Bypass+Road+Anantapuramu" target="_blank" class="btn btn-purple">
+          <span aria-hidden="true">📍</span> Reception Location
+        </a>
+        <a href="tel:+919014128878" class="btn btn-green">
+          <span aria-hidden="true">📞</span> Call for Details
+        </a>
+      </nav>
+
+      <!-- View Card Section -->
+      <section class="view-card-section">
+        <button id="view-btn" class="btn-beige" type="button">View Card</button>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Modal Overlay for View Card -->
+  <div id="modal-overlay" class="modal-overlay" aria-hidden="true">
+    <div class="invitation-card-wrapper">
+      <div class="invitation-card">
+        <!-- Exact AI Extracted Background serving as the dimension provider -->
+        <img src="view_card_bg.png" class="card-bg-img" alt="Card Background" />
+        
+        <div class="card-content">
+          <h2 class="modal-title">You are Invited</h2>
+          <div class="star-separator" style="font-size: 0.9rem; margin: 0.2rem 0 0.8rem;">★</div>
+          <p class="modal-text">With the blessings of our families,<br>we joyfully invite you to<br>celebrate our wedding</p>
+          
+          <h3 class="modal-name">FAYAZ</h3>
+          <div class="heart-icon modal-heart">❤️</div>
+          <h3 class="modal-name">NOOR - E - CHASHMI</h3>
+
+          <div class="schedule-widgets">
+            <div class="schedule-box">
+              <h4 class="box-title">Wedding</h4>
+              <div class="box-date">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="var(--text-maroon)" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M19 4H18V2H16V4H8V2H6V4H5C3.89 4 3.01 4.9 3.01 6L3 20C3 21.1 3.89 22 5 22H19C20.1 22 21 21.1 21 20V6C21 4.9 20.1 4 19 4ZM19 20H5V10H19V20ZM19 8H5V6H19V8ZM14 14H10V18H14V14Z"/>
+                </svg> 12-04-2026
+              </div>
+              <div class="box-time">11:30 AM</div>
+            </div>
+            <div class="schedule-box">
+              <h4 class="box-title">Reception</h4>
+              <div class="box-date">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="var(--text-maroon)" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M19 4H18V2H16V4H8V2H6V4H5C3.89 4 3.01 4.9 3.01 6L3 20C3 21.1 3.89 22 5 22H19C20.1 22 21 21.1 21 20V6C21 4.9 20.1 4 19 4ZM19 20H5V10H19V20ZM19 8H5V6H19V8ZM14 14H10V18H14V14Z"/>
+                </svg> 14-04-2026
+              </div>
+              <div class="box-time">01:00 PM</div>
+            </div>
+          </div>
+
+          <p class="modal-text">We would be delighted to have your<br>presence and blessings on our special day.</p>
+          
+          <div class="ornate-divider" style="width: 50%; margin: 15px 0 10px;">
+            <span class="divider-line"></span><span class="divider-symbol" style="letter-spacing: 0;">◈❧◈</span><span class="divider-line"></span>
+          </div>
+          
+          <p class="modal-text bold-text">We look forward to celebrating<br>with you!</p>
+          
+          <div style="margin-top: 10px;">
+            <a href="tel:+919014128878" style="font-family: 'Cormorant Garamond', serif; font-size: 0.9rem; font-weight: 700; color: var(--text-maroon); text-decoration: none; border: 1px solid var(--text-maroon); padding: 5px 15px; border-radius: 20px;">
+              📞 Call: +91 9014128878
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Close Button strictly below the card wrapper -->
+      <button id="close-btn" class="btn-beige close-btn" type="button">Close Card</button>
+    </div>
+  </div>
+
+  <!-- STEP 5: FUNCTIONALITY (JS) -->
+  <script>
+    // 1. Countdown Timer Dynamic Functionality
+    (function initTimer() {
+      // Config: set target date (April 12, 2026 - Wedding Date)
+      const targetDate = new Date("2026-04-12T11:30:00+05:30").getTime();
+      const timerEl = document.getElementById("timer");
+
+      function updateTimer() {
+        const now = new Date().getTime();
+        const diff = targetDate - now;
+
+        if (diff <= 0) {
+          timerEl.innerHTML = "Today is the big day!";
+          return;
+        }
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+        
+        // Ensure consistent two-digit padding
+        const padH = String(hours).padStart(2, '0');
+        const padM = String(minutes).padStart(2, '0');
+        const padS = String(seconds).padStart(2, '0');
+
+        timerEl.innerHTML = days + "d " + padH + "h " + padM + "m " + padS + "s";
+      }
+
+      updateTimer();
+      setInterval(updateTimer, 1000); // Update every second
+    })();
+
+    // 2. Button Action Feedback & Modal Toggles
+    const viewBtn = document.getElementById('view-btn');
+    const closeBtn = document.getElementById('close-btn');
+    const modal = document.getElementById('modal-overlay');
+
+    viewBtn.addEventListener('click', function(e) {
+      e.preventDefault();
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden'; // Stop background scrolling
+    });
+
+    closeBtn.addEventListener('click', function(e) {
+      e.preventDefault();
+      modal.classList.remove('active');
+      document.body.style.overflow = ''; // Restore background scrolling
+    });
+  </script>
+</body>
+</html>

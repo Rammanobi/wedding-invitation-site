@@ -1,0 +1,14 @@
+.firebase/
+*.log
+*.py
+weddingcard-*.json
+tmp/
+.system_generated/
+source_*.jpg
+*_raw.png
+*_sample.png
+debug_*.png
+parchment_*.png
+roses_*.png
+bg_patch*.png
+bg_390.jpg
